@@ -1,11 +1,11 @@
 trigger by: workflow_run
 current system time:
-UTC: 26-12-06 08:58:12
-北京时间: 26-12-06 16:58:12
+UTC: 26-12-07 10:35:53
+北京时间: 26-12-07 18:35:53
 current cron:
-UTC时间: '24 1,4,7 * * *'
-北京时间: '24 9,12,15 * * *'
-next cron:
 UTC时间: '54 1,4,7 * * *'
 北京时间: '54 9,12,15 * * *'
-next exec time: UTC(1:54) 北京时间(9:54)
+next cron:
+UTC时间: '52 1,4,7 * * *'
+北京时间: '52 9,12,15 * * *'
+next exec time: UTC(1:52) 北京时间(9:52)
